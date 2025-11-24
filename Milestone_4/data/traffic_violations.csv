@@ -1,0 +1,21 @@
+Violation_ID,Timestamp,Location,Violation_Type,Vehicle_Type,Severity
+1,06-11-2025 18:12,Intersection_5,Speeding,Car,High
+2,06-11-2025 17:45,Intersection_3,Parking,Bike,Low
+3,06-11-2025 16:20,Intersection_12,Red Light,Truck,Medium
+4,06-11-2025 15:59,Intersection_7,No Seatbelt,Van,High
+5,06-11-2025 15:10,Intersection_1,Signal Jump,Bus,Medium
+6,06-11-2025 14:45,Intersection_14,Speeding,Car,Low
+7,06-11-2025 14:30,Intersection_9,Parking,Truck,Medium
+8,06-11-2025 13:50,Intersection_6,No Seatbelt,Bike,High
+9,06-11-2025 13:21,Intersection_18,Red Light,Car,Medium
+10,06-11-2025 12:59,Intersection_2,Signal Jump,Van,Low
+11,06-11-2025 12:22,Intersection_15,Parking,Car,Low
+12,06-11-2025 11:48,Intersection_8,Speeding,Bus,High
+13,06-11-2025 11:12,Intersection_10,Red Light,Bike,Medium
+14,06-11-2025 10:35,Intersection_4,Signal Jump,Truck,Low
+15,06-11-2025 09:58,Intersection_13,No Seatbelt,Van,High
+16,06-11-2025 09:27,Intersection_11,Speeding,Car,Medium
+17,06-11-2025 08:58,Intersection_16,Red Light,Bus,Low
+18,06-11-2025 08:25,Intersection_17,Parking,Truck,Medium
+19,06-11-2025 07:45,Intersection_19,Signal Jump,Bike,High
+20,06-11-2025 07:10,Intersection_20,No Seatbelt,Car,Medium
